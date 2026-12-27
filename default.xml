@@ -34,4 +34,7 @@
   <project name="kernel_build" path="build">
     <linkfile src="build.sh" dest="build.sh" />
   </project>
+  <remote name="motorola" fetch="https://github.com/MotorolaMobilityLLC/" />
+  <project name="vendor-qcom-opensource-audio-kernel" path="development/mmi-w1uos/audio" revision="09bfaffa38beb014aa60b7ff93c6b9fa829ec4d4" upstream="refs/tags/MMI-W1UOS36H.35-39-7" remote="motorola" />
+  <project name="kernel-nfc-devicetree" path="development/mmi-w1uos/dt-nfc" revision="27fe93e45667ce382a757f5e391c35c0a04b3af2" upstream="refs/tags/MMI-W1UOS36H.35-39-7" remote="motorola" />
 </manifest>
